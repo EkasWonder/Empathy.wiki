@@ -1,0 +1,2 @@
+Welcome to the **Empathy** Wiki, where you will find most of the information on the mod.
+This Wiki will contain details on every item there is/will be in the mod, from the Crystals to the crafting ingredients.
